@@ -141,3 +141,20 @@ footer {
 
 .facts .wide { grid-column: span 2; }
 @media (max-width: 480px) { .facts .wide { grid-column: auto; } }
+
+/* language picker */
+.topbar nav { align-items: center; }
+.lang-select {
+  appearance: none; -webkit-appearance: none; cursor: pointer;
+  font: 600 14px/1 inherit; font-family: inherit; color: #fff;
+  background: rgba(255,255,255,.16) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20'/%3E%3C/svg%3E") no-repeat 10px center;
+  border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 7px 12px 7px 32px;
+}
+.lang-select:hover, .lang-select:focus { background-color: rgba(255,255,255,.26); outline: none; }
+.lang-select option { color: #1c1b2e; background: #fff; }
+@media (max-width: 560px) {
+  .topbar .wrap { flex-wrap: wrap; row-gap: 8px; }
+  .topbar nav a { font-size: 14px; }
+  .lang-select { padding: 6px 10px 6px 30px; font-size: 13px; }
+  header.hero { padding-top: 100px; }
+}
