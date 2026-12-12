@@ -175,3 +175,15 @@ footer {
   .lang-btn { font-size: 13px; padding: 5px 10px 5px 8px; }
   header.hero { padding-top: 100px; }
 }
+
+/* legal pages (privacy, terms) */
+header.hero-small { padding: 76px 0 30px; }
+header.hero-small h1 { font-size: clamp(26px, 5vw, 36px); margin: 0; }
+.legal { max-width: 760px; line-height: 1.65; }
+.legal h2 { font-size: 19px; margin: 32px 0 8px; }
+.legal ul { padding-left: 20px; }
+.legal li { margin-bottom: 6px; }
+.legal .updated { color: var(--muted); font-size: 14px; margin: 28px 0 8px; }
+.legal .doc-note { background: var(--soon-bg); color: var(--soon-ink); border-radius: 12px; padding: 10px 14px; font-size: 14px; }
+.legal .app-list { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 20px 6px; margin: 16px 0; }
+@media (max-width: 560px) { header.hero-small { padding-top: 112px; } }

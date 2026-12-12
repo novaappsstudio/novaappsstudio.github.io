@@ -51,7 +51,17 @@
     });
     document.documentElement.lang = lang;
     shots(lang);
+    docs(lang);
     setPicker(lang);
+  }
+
+  // legal pages: show the article for this language, English if there is none
+  function docs(lang) {
+    var blocks = Array.prototype.slice.call(document.querySelectorAll('[data-doc-lang]'));
+    if (!blocks.length) return;
+    var has = blocks.some(function (b) { return b.getAttribute('data-doc-lang') === lang; });
+    var show = has ? lang : 'en';
+    blocks.forEach(function (b) { b.hidden = b.getAttribute('data-doc-lang') !== show; });
   }
 
   // swap screenshots to screens/<lang>/ when that language is listed in data-shots
