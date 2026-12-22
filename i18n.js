@@ -79,7 +79,7 @@
 
   function load(lang) {
     if (lang === 'en') { apply('en', null); return; }
-    fetch(base + 'i18n/' + lang + '.json')
+    fetch(base + 'i18n/' + lang + '.json?v=2')
       .then(function (r) { return r.json(); })
       .then(function (d) { apply(lang, d); })
       .catch(function () { apply('en', null); });
